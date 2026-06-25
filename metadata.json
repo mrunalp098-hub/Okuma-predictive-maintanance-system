@@ -1,0 +1,6 @@
+{
+  "name": "Okuma Predictive Maintenance System",
+  "description": "An AI-powered Industry 4.0 predictive maintenance dashboard and digital twin prototype for the Okuma DS223MSR CNC machine, utilizing triaxial vibration analysis, motor currents, and thermal models to anticipate failures and optimize uptime.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
